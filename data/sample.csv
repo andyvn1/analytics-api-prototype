@@ -1,0 +1,16 @@
+name,age,department,salary,years_experience
+Alice,32,Engineering,95000,8
+Bob,28,Marketing,62000,4
+Carol,45,Engineering,120000,18
+Dave,31,Sales,58000,6
+Eve,,Engineering,87000,5
+Frank,40,Marketing,71000,12
+Grace,27,Sales,54000,2
+Heidi,38,Engineering,110000,14
+Ivan,52,Management,145000,25
+Judy,34,Marketing,68000,9
+,29,Sales,56000,3
+Karl,61,Management,160000,35
+Lena,23,Engineering,72000,1
+Mike,47,Sales,65000,20
+Nina,36,Engineering,98000,11
